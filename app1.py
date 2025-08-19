@@ -7,7 +7,7 @@ import uvicorn
 
 from ip import read_ips, save_ips
 
-app = FastAPI(title="不使用模型的 API 示例")
+app = FastAPI(title="不使用模型的 API 示例",openapi_url=None,docs_url=None,redoc_url=None)
 
 # 模拟数据库
 items = [
